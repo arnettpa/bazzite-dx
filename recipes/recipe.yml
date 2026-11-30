@@ -36,8 +36,8 @@ modules:
         - gpu-screen-recorder-ui
         - code
         - golang
-        - dotnet-sdk-10.0
-        - dotnet-runtime-10.0
+        - dotnet-sdk-11.0
+        - dotnet-runtime-11.0
         # - ghostty
     # remove:
     #   packages:
